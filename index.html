@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071c2a">
+<title>BLACKMAN DIGITAL | Premium Website Packages</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#071923;--panel:#102b39;--panel2:#143747;--ink:#f3f6f7;--muted:#a8bac2;--peach:#e8bda7;--line:rgba(214,232,239,.14);--teal:#64c5c1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% 8%,#164052 0%,#0a2330 42%,#06141d 100%);color:var(--ink);font-family:'DM Sans',sans-serif;min-height:100vh;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;background-image:linear-gradient(30deg,transparent 49.5%,rgba(175,215,224,.12) 50%,transparent 50.5%),linear-gradient(150deg,transparent 49.5%,rgba(175,215,224,.08) 50%,transparent 50.5%);background-size:110px 110px;mask-image:linear-gradient(to bottom,black,transparent 85%)}
+header{width:min(1120px,92%);margin:auto;padding:26px 0;display:flex;align-items:center;justify-content:space-between;position:relative;z-index:2}
+.brand{font:800 17px 'Manrope',sans-serif;letter-spacing:2px}.brand span{color:var(--peach)}.tag{font-size:11px;letter-spacing:2px;color:var(--muted);text-transform:uppercase}
+main{width:min(1120px,92%);margin:auto;position:relative;z-index:1;padding:42px 0 80px}
+.intro{text-align:center;margin:0 auto 38px;max-width:700px}.eyebrow{color:var(--teal);font-size:11px;letter-spacing:3px;text-transform:uppercase;font-weight:700}.intro h1{font:800 clamp(34px,6vw,62px)/1.08 'Manrope',sans-serif;letter-spacing:-2px;margin:15px 0 14px}.intro h1 em{font-style:normal;color:var(--peach)}.intro p{color:var(--muted);line-height:1.7;margin:0 auto;max-width:540px;font-size:15px}
+.stage{height:510px;position:relative;perspective:1400px;touch-action:pan-y;user-select:none;margin:0 auto;max-width:1000px}
+.card{position:absolute;top:12px;left:50%;width:min(340px,78vw);min-height:445px;padding:30px 27px 25px;border:1px solid rgba(222,238,243,.19);border-radius:25px;background:linear-gradient(145deg,rgba(27,62,78,.98),rgba(10,31,43,.98));box-shadow:0 28px 65px rgba(0,0,0,.35),inset 0 1px rgba(255,255,255,.08);transform-style:preserve-3d;transition:transform .72s cubic-bezier(.2,.75,.2,1),opacity .55s,filter .55s;will-change:transform;overflow:hidden}
+.card:before{content:"";position:absolute;width:240px;height:240px;border-radius:50%;background:var(--glow,rgba(100,197,193,.18));filter:blur(38px);right:-105px;top:-115px;pointer-events:none;transition:transform .7s}
+.card:after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(120deg,rgba(255,255,255,.12),transparent 27%,transparent 72%,rgba(255,255,255,.04));opacity:.75}
+.card:hover{box-shadow:0 38px 85px rgba(0,0,0,.48),0 0 34px var(--glow,rgba(100,197,193,.16)),inset 0 1px rgba(255,255,255,.18)}
+.card:hover:before{transform:translate(-20px,18px) scale(1.18)}
+.card[data-index="0"]{--glow:rgba(202,218,226,.23);background:linear-gradient(145deg,#34434c,#172a35);border-color:rgba(214,229,235,.36)}
+.card[data-index="1"]{--glow:rgba(76,151,255,.25);background:linear-gradient(145deg,#174b70,#102b46);border-color:rgba(116,190,255,.5)}
+.card[data-index="2"]{--glow:rgba(220,178,112,.24);background:linear-gradient(145deg,#36534f,#192f31);border-color:rgba(224,190,139,.48)}
+.card.featured{background:linear-gradient(145deg,#174b70,#102b46);border-color:rgba(116,190,255,.58);box-shadow:0 32px 80px rgba(0,0,0,.42),0 0 35px rgba(76,151,255,.14),inset 0 1px rgba(255,255,255,.12)}
+.card .plan{color:#f2d5bd}
+.card[data-index="1"] .plan{color:#a9d7ff}
+.card[data-index="2"] .plan{color:#f0d19a}
+.card .price{position:relative;z-index:1;text-shadow:0 8px 28px rgba(0,0,0,.22)}
+.card ul{position:relative;z-index:1}
+.card li{padding:8px 10px;margin:7px 0;border-radius:9px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.045);transition:transform .22s,background .22s}
+.card li:hover{transform:translateX(5px);background:rgba(255,255,255,.09)}
+.card li:before{content:"✦";font-size:11px;color:var(--accent,var(--teal));margin-top:1px}
+.card[data-index="0"]{--accent:#d6e4eb}.card[data-index="1"]{--accent:#9bd2ff}.card[data-index="2"]{--accent:#f0d19a}
+.card[data-index="0"]:hover{transform:translateX(-50%) translateZ(112px) rotateY(0deg) scale(1.015)}
+.card[data-index="1"]:hover{transform:translateX(-50%) translateZ(112px) rotateY(0deg) scale(1.015)}
+.card[data-index="2"]:hover{transform:translateX(-50%) translateZ(112px) rotateY(0deg) scale(1.015)}
+.card.featured{border-color:rgba(232,189,167,.62);background:linear-gradient(145deg,#1b4654,#102c3a);box-shadow:0 32px 80px rgba(0,0,0,.42),0 0 35px rgba(100,197,193,.1),inset 0 1px rgba(255,255,255,.12)}
+.card .topline{display:flex;justify-content:space-between;align-items:center;gap:10px}.plan{font:700 12px 'Manrope';letter-spacing:2px;text-transform:uppercase;color:var(--peach)}.pill{font-size:10px;color:#10242b;background:var(--peach);padding:7px 10px;border-radius:99px;font-weight:800;letter-spacing:.7px}
+.card-mark{position:relative;z-index:1;font-size:9px;letter-spacing:2px;color:rgba(230,240,244,.56);margin-top:13px}.price{font:800 43px 'Manrope';letter-spacing:-2px;margin:23px 0 3px}.price small{font:500 13px 'DM Sans';letter-spacing:0;color:var(--muted)}.sub{font-size:13px;color:var(--muted);padding-bottom:22px;border-bottom:1px solid var(--line)}
+ul{position:relative;z-index:1;padding:0;margin:17px 0 20px;list-style:none}li{font-size:13px;color:#d9e3e7;margin:9px 0;display:flex;gap:10px;align-items:flex-start}li:before{content:"✓";color:var(--teal);font-weight:700}
+
+/* The active card is raised; adjacent cards sit behind with perspective. */
+.card[data-pos="0"]{transform:translateX(-50%) translateZ(100px) rotateY(0deg) scale(1);opacity:1;z-index:5;filter:none}
+.card[data-pos="-1"]{transform:translateX(calc(-50% - 265px)) translateZ(-110px) rotateY(27deg) scale(.82);opacity:.66;z-index:3;filter:saturate(.72)}
+.card[data-pos="1"]{transform:translateX(calc(-50% + 265px)) translateZ(-110px) rotateY(-27deg) scale(.82);opacity:.66;z-index:3;filter:saturate(.72)}
+.card[data-pos="-2"]{transform:translateX(calc(-50% - 450px)) translateZ(-260px) rotateY(36deg) scale(.68);opacity:0;z-index:1}
+.card[data-pos="2"]{transform:translateX(calc(-50% + 450px)) translateZ(-260px) rotateY(-36deg) scale(.68);opacity:0;z-index:1}
+.controls{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:-6px}.arrow{width:43px;height:43px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.06);color:var(--ink);font-size:20px;cursor:pointer;transition:.2s}.arrow:hover{background:var(--peach);color:#10242b;transform:scale(1.06)}.dots{display:flex;gap:8px}.dot{width:7px;height:7px;border:0;border-radius:20px;background:#617780;padding:0;cursor:pointer;transition:.25s}.dot.active{width:25px;background:var(--peach)}
+.hint{text-align:center;color:#8299a3;font-size:11px;letter-spacing:.4px;margin-top:17px}.note{max-width:700px;margin:40px auto 0;text-align:center;border-top:1px solid var(--line);padding-top:22px;color:#91a6af;font-size:11px;line-height:1.7}.note strong{color:#c8d6db}
+footer{width:min(1120px,92%);margin:auto;padding:0 0 28px;text-align:center;color:#718892;font-size:11px;letter-spacing:.7px}
+@media(max-width:700px){header{padding:20px 0}.tag{font-size:9px}.intro{margin-bottom:20px}.stage{height:500px;perspective:1100px}.card{top:12px;width:min(320px,82vw);min-height:440px;padding:26px 23px}.card[data-pos="-1"]{transform:translateX(calc(-50% - 175px)) translateZ(-100px) rotateY(25deg) scale(.78);opacity:.35}.card[data-pos="1"]{transform:translateX(calc(-50% + 175px)) translateZ(-100px) rotateY(-25deg) scale(.78);opacity:.35}.card[data-pos="-2"],.card[data-pos="2"]{opacity:0}.price{font-size:40px}.note{margin-top:28px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="brand">BLACKMAN <span>DIGITAL</span></div><div class="tag">Websites that move business forward</div></header>
+<main>
+<section class="intro"><div class="eyebrow">Simple plans. Strong online presence.</div><h1>Choose your <em>website</em> plan.</h1><p>Professional websites designed to help your business look credible, reach more people and grow online.</p></section>
+<section class="stage" id="stage" aria-label="Swipe through website packages">
+  <article class="card" data-index="0"><div class="topline"><span class="plan">Basic</span></div><div class="price">₹2,999</div><div class="sub">A clean starting point for your business.</div><div class="card-mark">01 / STARTER EXPERIENCE</div><ul><li>Single-page landing website</li><li>Business introduction</li><li>WhatsApp contact integration</li><li>Mobile responsive design</li><li>Professional contact section</li></ul></article>
+  <article class="card featured" data-index="1"><div class="topline"><span class="plan">Pro</span><span class="pill">POPULAR CHOICE</span></div><div class="price">₹4,999</div><div class="sub">More room to present your services.</div><div class="card-mark">02 / BUSINESS GROWTH</div><ul><li>5-page business website</li><li>Customer review section</li><li>Google Business Profile link</li><li>WhatsApp enquiry integration</li><li>Google Maps integration</li><li>Basic SEO setup</li></ul></article>
+  <article class="card" data-index="2"><div class="topline"><span class="plan">Premium</span></div><div class="price">₹7,999</div><div class="sub">A richer website experience for growing brands.</div><div class="card-mark">03 / PREMIUM EXPERIENCE</div><ul><li>Custom-designed website</li><li>Advanced 3D animations</li><li>Customer login system</li><li>Booking / appointment system</li><li>Website analytics dashboard</li></ul></article>
+</section>
+<div class="controls"><button class="arrow" id="prev" aria-label="Previous package">‹</button><div class="dots" id="dots"><button class="dot active" aria-label="Show Basic package"></button><button class="dot" aria-label="Show Pro package"></button><button class="dot" aria-label="Show Premium package"></button></div><button class="arrow" id="next" aria-label="Next package">›</button></div>
+<div class="hint">SWIPE • DRAG • USE ARROWS TO EXPLORE</div>
+<div class="hint" style="margin-top:12px;color:#e8bda7;font-size:12px">ALL PACKAGES INCLUDE 1-YEAR DOMAIN + HOSTING</div>
+<div class="note"><strong>Package note:</strong> All packages include 1-year domain + hosting. Renewal after the first year is charged separately. Final scope, content and delivery timeline will be confirmed in writing before the project starts.</div>
+</main>
+<footer>© 2026 BLACKMAN DIGITAL · BUILT FOR BUSINESS</footer>
+<script>
+(() => {
+ const cards=[...document.querySelectorAll('.card')], dots=[...document.querySelectorAll('.dot')];
+ const stage=document.getElementById('stage'); let active=0, startX=0, dragging=false;
+ function render(){cards.forEach((card,i)=>{let d=i-active;if(d>1)d-=3;if(d< -1)d+=3;card.dataset.pos=String(d);card.setAttribute('aria-hidden',d!==0?'true':'false')});dots.forEach((dot,i)=>dot.classList.toggle('active',i===active))}
+ function go(n){active=(n+3)%3;render()}
+ document.getElementById('prev').addEventListener('click',()=>go(active-1));
+ document.getElementById('next').addEventListener('click',()=>go(active+1));
+ dots.forEach((dot,i)=>dot.addEventListener('click',()=>go(i)));
+ stage.addEventListener('pointerdown',e=>{startX=e.clientX;dragging=true;stage.setPointerCapture(e.pointerId)});
+ stage.addEventListener('pointerup',e=>{if(!dragging)return;let dx=e.clientX-startX;if(Math.abs(dx)>45)go(active+(dx<0?1:-1));dragging=false});
+ stage.addEventListener('pointercancel',()=>dragging=false);
+ window.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(active+1);if(e.key==='ArrowLeft')go(active-1)});
+ render();
+})();
+</script>
+</body></html>
